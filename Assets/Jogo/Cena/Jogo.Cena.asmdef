@@ -1,0 +1,1 @@
+{ "name": "Jogo.Cena", "rootNamespace": "Jogo", "references": ["Jogo.Nucleo", "Unity.InputSystem", "UnityEngine.UI"], "autoReferenced": true }
